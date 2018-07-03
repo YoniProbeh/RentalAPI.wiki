@@ -16,7 +16,8 @@ The Application Consists Of 2 Separate Projects:
 
 **Server:**
 * Sharing Properties & Functionality via Inheritance 
-* Generic Context Managers: `IEnumerable<TModel> result = await this.Context.Set<TModel>).Where(predicate).ToListAsync();`
+* Generic Context Managers: 
+`IEnumerable<TModel> result = await this.Context.Set<TModel>).Where(predicate).ToListAsync();`
 * Interfaces & Generic Interfaces
 * Working With Enums
 * Generic Enum via `MyEnum<TEnum>` && Custom Enum Methods
