@@ -6,7 +6,7 @@ This Application Is Designed To Resemble A Functional Car Rental Agency Web Serv
 
 The Application Consists Of 2 Separate Projects: 
 1. Client: Angular 5 & Bootstrap
-1. Server: .Net Web API & Entity Framework.
+2. Server: .Net Web API & Entity Framework.
 
 ### Conventions Practiced In This Project:
 **1. Client:**
